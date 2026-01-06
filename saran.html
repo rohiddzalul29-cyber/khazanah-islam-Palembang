@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tentang Kami - Khazanah Islam Palembang</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="plg.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="nav-links">
+        <a href="index.html">BERANDA</a>
+        <a href="tentangkami.html" class="active">TENTANG KAMI</a>
+        <a href="https://wa.me/6282227281213?">KONTAK</a>
+      </div>
+    </nav>
+
+    <div class="about-container">
+      <section class="profile-section">
+        <h1 class="logo-text">Sosok di Balik Layar</h1>
+        <div class="profile-card">
+          <div class="profile-img">
+            <img src="pas foto.jpeg" alt="Foto Profil" />
+          </div>
+          <div class="profile-info">
+            <h2>Muhammad Rohid Dzalul</h2>
+            <p class="role">Developer & Digital Archivist</p>
+            <p class="bio">
+              Halo! Saya adalah pengembang di balik proyek ini. Melalui Khazanah
+              Islam Palembang, saya ingin menjembatani sejarah masa lalu dengan
+              teknologi masa kini agar warisan budaya kita tidak terlupakan oleh
+              zaman.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section">
+        <h2 class="section-title">Hubungi Saya</h2>
+        <p style="text-align: center; color: #888; margin-bottom: 30px">
+          Punya pertanyaan atau ingin berkolaborasi? Kirimkan pesan di bawah
+          ini.
+        </p>
+
+        <form
+          action="https://formspree.io/f/xqezbqgn"
+          method="POST"
+          class="contact-form"
+        >
+          <div class="form-group">
+            <input
+              type="text"
+              name="name"
+              placeholder="Nama Lengkap"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <input
+              type="email"
+              name="email"
+              placeholder="Email Aktif"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <textarea
+              name="message"
+              rows="5"
+              placeholder="Tulis pesan Anda di sini..."
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="submit-btn">KIRIM PESAN</button>
+        </form>
+        <div id="responseMessage" class="response-msg"></div>
+      </section>
+    </div>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>Khazanah Islam Palembang</h3>
+          <p>
+            Media informasi digital yang didedikasikan untuk melestarikan dan
+            memperkenalkan kekayaan sejarah Islam di Kota Palembang kepada
+            dunia.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#">Galeri Sejarah</a></li>
+            <li><a href="#">Tentang Kami</a></li>
+            <li><a href="https://wa.me/6282227281213?text">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Media Sosial</h4>
+          <div class="social-links">
+            <a href="https://instagram.com/mrhd_26">Instagram</a>
+            <a href="https://tiktok.com/@volkswagen_260">Tiktok</a>
+            <a href="https://github.com/rohiddzalul29-cyber">Github</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 Dokumentasi pribadi Khazanah Islam Palembang. Seluruh Hak
+          Cipta Dilindungi.
+        </p>
+      </div>
+    </footer>
+
+    <script src="plg.js"></script>
+  </body>
+</html>

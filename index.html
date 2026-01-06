@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L86YCYJNC3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-L86YCYJNC3');
+</script>
+ <link rel="icon" type="image/png" href="logolagi-removebg-preview.png" />
+    <title>Khazanah Islam Palembang</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lora:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="plg.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="nav-links">
+        <a href="#" onclick="showHome()">BERANDA</a>
+        <a href="tentangkami.html"onclick="showHome()">TENTANG KAMI</a>
+        <a href="https://wa.me/6282227281213?"onclick="showHome()">KONTAK</a>
+        <a href="saran.html"onclick="showHome()">LAPOR</a>
+      </div>
+    </nav>
+
+    <section id="home-page">
+      <header>
+        <div class="logo-text">Khazanah Islam Palembang</div>
+        <p class="tagline">
+          Menelusuri Jejak Sejarah Peradaban Islam di Bumi Sriwijaya
+        </p>
+      </header>
+
+      <div class="main-categories">
+        <div class="category-card" onclick="openCategory('kesultanan')">
+          <div class="cat-img-box">
+            <img src="kesultanan.png" alt="Kesultanan" />
+          </div>
+          <div class="cat-info">
+            <h2>Peninggalan Kesultanan Palembang Darussalam</h2>
+            <p>10 Koleksi Sejarah Masa Kejayaan Sultan</p>
+          </div>
+        </div>
+
+        <div class="category-card" onclick="openCategory('kota')">
+          <div class="cat-img-box">
+            <img src="islam.png" alt="Kota Palembang" />
+          </div>
+          <div class="cat-info">
+            <h2>Peninggalan Islam Kota Palembang</h2>
+            <p>5 Situs Bersejarah di Sudut Kota</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="category-page" style="display: none">
+      <header>
+        <h1 id="category-title" class="logo-text"></h1>
+        <button class="back-btn" onclick="showHome()">← KEMBALI</button>
+      </header>
+      <div id="gallery-grid" class="gallery"></div>
+    </section>
+
+    <div id="infoModal" class="modal">
+      <span class="close-btn" onclick="closePopup()">&times;</span>
+      <div class="modal-content">
+        <div class="modal-body">
+          <div class="modal-left">
+            <img id="popupImg" src="" alt="Preview" />
+          </div>
+          <div class="modal-right">
+            <h2 id="popupTitle"></h2>
+            <div class="separator"></div>
+            <p id="popupDesc"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Khazanah Islam Palembang</h3>
+                <p>Media informasi digital yang didedikasikan untuk melestarikan dan memperkenalkan kekayaan sejarah Islam di Kota Palembang kepada dunia.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="#">Beranda</a></li>
+                    <li><a href="#">Galeri Sejarah</a></li>
+                    <li><a href="tentangkami.html">Tentang Kami</a></li>
+                    <li><a href="https://wa.me/6282227281213?text">Kontak</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Media Sosial</h4>
+                <div class="social-links">
+                    <a href="https://instagram.com/mrhd_26">Instagram</a>
+                    <a href="https://tiktok.com/@volkswagen_260">Tiktok</a>
+                    <a href="https://github.com/rohiddzalul29-cyber">Github</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dokumentasi pribadi Khazanah Islam Palembang. Seluruh Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="plg.js"></script>
+</body>
+    <script src="plg.js"></script>
+  </body>
+</html>
