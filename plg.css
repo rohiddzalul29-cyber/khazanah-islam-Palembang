@@ -60,6 +60,57 @@ header {
   text-align: center;
   padding: 50px 20px;
 }
+@media (max-width: 768px) {
+  /* Menyesuaikan jarak header agar tidak terlalu jauh dari atas */
+  header {
+    padding: 30px 15px 20px 15px;
+  }
+
+  /* Ukuran Judul Utama di HP */
+  .logo-text {
+    font-size: 1.4rem; /* Diperkecil agar tidak terpotong */
+    line-height: 1.3;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+  }
+
+  /* Ukuran Tagline di HP */
+  .tagline {
+    font-size: 0.75rem;
+    line-height: 1.5;
+    padding: 0 10px;
+    max-width: 90%;
+    margin: 0 auto;
+  }
+
+  /* Perbaikan Navigasi agar muat dalam satu baris */
+  nav {
+    padding: 15px 5px;
+    justify-content: center; /* Rata tengah di HP */
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 8px; /* Jarak antar menu dipersempit */
+  }
+
+  .nav-links a {
+    font-size: 0.65rem; /* Ukuran font menu sangat kecil agar muat */
+    margin-left: 0;
+    padding: 5px;
+  }
+
+  /* Hiasan garis di bawah header agar lebih manis */
+  header::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 1px;
+    background: var(--gold);
+    margin: 15px auto 0;
+    opacity: 0.5;
+  }
+}
 .logo-text {
   font-family: "Cinzel";
   color: var(--gold);
